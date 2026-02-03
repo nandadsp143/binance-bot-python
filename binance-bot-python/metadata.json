@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Binance Bot & Python Gen",
+  "description": "A React-based trading terminal for Binance Futures Testnet that also uses Gemini to generate the Python source code required for the interview task.",
+  "requestFramePermissions": []
+}
